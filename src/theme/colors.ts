@@ -1,0 +1,17 @@
+export const colors = {
+  primary: '#FFD700',
+  primaryDark: '#FFA500',
+  secondary: '#000000',
+  background: '#1A1A1A',
+  surface: '#2D2D2D',
+  surfaceLight: '#3D3D3D',
+  text: '#FFFFFF',
+  textSecondary: '#CCCCCC',
+  textDark: '#000000',
+  success: '#4CAF50',
+  error: '#F44336',
+  warning: '#FF9800',
+  border: '#FFD700',
+  shadow: 'rgba(255, 215, 0, 0.3)',
+  gradient: ['#FFD700', '#FFA500'],
+};
